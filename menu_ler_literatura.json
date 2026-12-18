@@ -1,39 +1,51 @@
 {
   "categorias_menu": [
     {
-      "tag_macro": "Literatura_BR",
-      "titulo_macro": "Literatura Brasileira",
-      "icone_macro": "menu_book",
+      "tag_macro": "Literatura",
+      "titulo_macro": "Literatura",
+      "icone_macro": "auto_stories",
       "subcategorias": [
-        {"titulo": "Barroco e Origens", "tag": "Barroco_BR", "icone": "history_edu"},
-        {"titulo": "Romantismo", "tag": "Romantismo", "icone": "auto_stories"},
-        {"titulo": "Realismo e Parnasianismo", "tag": "Realismo", "icone": "psychology"},
-        {"titulo": "Naturalismo", "tag": "Naturalismo", "icone": "gavel"},
-        {"titulo": "Modernismo", "tag": "Modernismo", "icone": "palette"},
-        {"titulo": "Contemporânea", "tag": "Contemporanea_BR", "icone": "deck"},
-        {"titulo": "Contos", "tag": "Contos_BR", "icone": "flare"}
-      ]
-    },
-    {
-      "tag_macro": "Literatura_EST",
-      "titulo_macro": "Literatura Estrangeira",
-      "icone_macro": "public",
-      "subcategorias": [
-        {"titulo": "Anglo-Americana", "tag": "ANG_EST", "icone": "flag"},
-        {"titulo": "Literatura Russa", "tag": "RUS_EST", "icone": "ac_unit"},
-        {"titulo": "Francesa e Ocidental", "tag": "EU_OC_EST", "icone": "euro"},
-        {"titulo": "Hispano-Portuguesa", "tag": "HISP_PT_EST", "icone": "language"},
-        {"titulo": "Oriental e Africana", "tag": "OUTRAS_EST", "icone": "terrain"}
+        {
+          "tag": "Literatura_BR",
+          "titulo": "Literatura Brasileira",
+          "icone": "menu_book",
+          "descricao": "Clássicos do cenário literário e romancistas nacionais.",
+          "estilos": [
+            { "tag": "Barroco_BR", "titulo": "Barroco" },
+            { "tag": "Romantismo", "titulo": "Romantismo" },
+            { "tag": "Realismo", "titulo": "Realismo" },
+            { "tag": "Naturalismo", "titulo": "Naturalismo" },
+            { "tag": "Modernismo", "titulo": "Modernismo" }
+          ]
+        },
+        {
+          "tag": "Europa",
+          "titulo": "Literatura Europeia",
+          "icone": "public",
+          "descricao": "Clássicos da Europa continental traduzidos."
+        },
+        {
+          "tag": "Anglo_Americana",
+          "titulo": "Literatura Anglo-Americana",
+          "icone": "auto_stories",
+          "descricao": "Obras de língua inglesa do Reino Unido e das Américas."
+        },
+        {
+          "tag": "Russa",
+          "titulo": "Literatura Russa",
+          "icone": "menu_book",
+          "descricao": "Grandes narrativas e clássicos da tradição russa."
+        }
       ]
     },
     {
       "tag_macro": "Filosofia",
-      "titulo_macro": "Philosophia",
+      "titulo_macro": "Filosofia e Religião",
       "icone_macro": "psychology",
       "subcategorias": [
         {
           "tag": "Filosofia_Classica",
-          "titulo": "Filosofia Clássica",
+          "titulo": "Filosofia Clássica (Antiga)",
           "icone": "gavel",
           "descricao": "Do séc. VI a.C. ao séc. V d.C. Foco na origem do pensamento racional."
         },
@@ -54,42 +66,57 @@
           "titulo": "Filosofia Contemporânea",
           "icone": "gavel",
           "descricao": "Do séc. XIX aos dias atuais. Críticas à razão, linguagem e sociedade."
+        },
+        {
+          "tag": "Religiao_Teologia",
+          "titulo": "Religião e Teologia",
+          "icone": "church",
+          "descricao": "Estudos teológicos, obras de espiritualidade e grandes tradições de fé."
         }
       ]
-    }
-  ],
-  "raias_home": [
-    {
-      "id": "br_classicos_1",
-      "titulo": "🇧🇷 Literatura Brasileira - Clássicos I",
-      "criterio": "tag_unica",
-      "valor": "Literatura_BR",
-      "dividir_metade": true,
-      "bloco": 1
     },
     {
-      "id": "br_classicos_2",
-      "titulo": "🇧🇷 Literatura Brasileira - Clássicos II",
-      "criterio": "tag_unica",
-      "valor": "Literatura_BR",
-      "dividir_metade": true,
-      "bloco": 2
+      "tag_macro": "Didaticos",
+      "titulo_macro": "Livros Didáticos",
+      "icone_macro": "school",
+      "subcategorias": [
+        {
+          "tag": "Didatico_Humanas",
+          "titulo": "Línguas e Humanas",
+          "icone": "history_edu",
+          "descricao": "Conteúdos didáticos de História, Geografia e Língua Portuguesa."
+        },
+        {
+          "tag": "Didatico_Exatas",
+          "titulo": "Matemática e Exatas",
+          "icone": "functions",
+          "descricao": "Livros de apoio, fórmulas e conceitos de ciências exatas."
+        },
+        {
+          "tag": "Didatico_Natureza",
+          "titulo": "Ciências da Natureza",
+          "icone": "biotech",
+          "descricao": "Estudos de Biologia, Física e Química Geral."
+        }
+      ]
     },
     {
-      "id": "literatura_estrangeira",
-      "titulo": "🌎 Literatura Estrangeira",
-      "criterio": "tag_unica",
-      "valor": "Literatura_EST"
-    },
-    {
-      "id": "filosofia_geral",
-      "titulo": "🏛️ Philosophia",
-      "criterio": "multiplas_tags",
-      "valores_tags": [
-        "Filosofia_Classica",
-        "Filosofia_Medieval",
-        "Filosofia_Moderna",
-        "Filosofia_Contemporanea"
+      "tag_macro": "Institucional",
+      "titulo_macro": "Institucional",
+      "icone_macro": "business",
+      "subcategorias": [
+        {
+          "tag": "Inst_Normas",
+          "titulo": "Comunicados e Normas",
+          "icone": "assignment_late",
+          "descricao": "Regulamentos vigentes e regimentos internos institucionais."
+        },
+        {
+          "tag": "Inst_Guias",
+          "titulo": "Guias e Manuais",
+          "icone": "help_center",
+          "descricao": "Manuais práticos de apoio e orientação estudantil diária."
+        }
       ]
     }
   ]
